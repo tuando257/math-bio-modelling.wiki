@@ -15,15 +15,14 @@
 
 ## Schedule:
 
-|      | Lecture                                                      | Slide                                                        | Notebook                                                     |
-| :--- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| 1    | Introduction of Biomodelling                                 | [Lecture 1](https://github.com/tuando257/math-bio-modelling/raw/main/lecture1/slides/lecture1.pdf) | [Lecture 1](https://github.com/tuando257/math-bio-modelling/blob/main/lecture1/notebook/lecture1notebook.jl) |
-| 2    | First order linear difference equation<br />Discrete logistic model |                                                              |                                                              |
-| 3    | Vectors and Matrices                                         |                                                              |                                                              |
-| 4    | Second-order difference equation<br />System of linear difference equations |                                                              |                                                              |
-| 5    | System of non-linear difference equations                    |                                                              |                                                              |
-| 6    | First order ODE                                              |                                                              |                                                              |
-| 7    | System of ODEs                                               |                                                              |                                                              |
-| 8    | System of ODEs ctn                                           |                                                              |                                                              |
-
+|      | Lecture                                                      | Slide                                                        | Notebook                                                     | Homework      |
+| :--- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------- |
+| 1    | Introduction of Biomodelling                                 | [Lecture 1](https://github.com/tuando257/math-bio-modelling/raw/main/lecture1/slides/lecture1.pdf) | [Lecture 1](https://github.com/tuando257/math-bio-modelling/blob/main/lecture1/notebook/lecture1notebook.jl) | [Lecture 1]() |
+| 2    | First order linear difference equation<br />Discrete logistic model |                                                              |                                                              |               |
+| 3    | Vectors and Matrices                                         |                                                              |                                                              |               |
+| 4    | Second-order difference equation<br />System of linear difference equations |                                                              |                                                              |               |
+| 5    | System of non-linear difference equations                    |                                                              |                                                              |               |
+| 6    | First order ODE                                              |                                                              |                                                              |               |
+| 7    | System of ODEs                                               |                                                              |                                                              |               |
+| 8    | System of ODEs ctn                                           |                                                              |                                                              |               |
 
